@@ -1,7 +1,7 @@
 name: Lint PR Title
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
@@ -9,10 +9,7 @@ on:
       - reopened
 
 permissions:
-  contents: read
-  # The action reports a rejected title by posting a comment on the pull request, which
-  # needs write access. Without it the job fails with a 403 instead of explaining why.
-  pull-requests: write
+  pull-requests: read
 
 jobs:
   validate:
