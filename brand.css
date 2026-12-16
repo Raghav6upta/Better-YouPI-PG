@@ -1,0 +1,31 @@
+.kit .intro {margin: 8vw 0 48px}
+.kit h1 {margin-block: 0 20px}
+.kit h2 {font-size: clamp(34px,3.4vw,56px)}
+.kit p {font-size: clamp(16px,1.4vw,21px); max-width: 51ch; color: var(--dim); letter-spacing: -.02em; margin-top: 16px}
+.kit section {margin-block: var(--space)}
+.downloads, .palette {display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px}
+.downloads span {display: grid; place-items: center; background: var(--paper); aspect-ratio: 1.52; border-radius: 22px; border: 1px solid var(--line); padding: 10%}
+.downloads img {width: 85%; height: auto; transition: transform .35s}
+.downloads a:hover img {transform: scale(1.055)}
+.downloads a:nth-child(2) span {background: var(--ink)}
+.downloads a:last-child img {width: 33%}
+.downloads b, .downloads small {display: flex; align-items: center; justify-content: space-between; margin-top: 12px; font-weight: 570; letter-spacing: -.02em}
+.downloads small {margin: 0; color: var(--blue); gap: 7px}
+.palette {grid-template-columns: repeat(5,1fr); margin-top: 32px; gap: 10px}
+.palette div {aspect-ratio: 1.3; border-radius: 18px; background: var(--blue); color: white; padding: 21px; display: flex; justify-content: space-between; flex-direction: column; font-size: 20px; font-weight: 550}
+.palette div:nth-child(2) {background: var(--ink)}
+.palette div:nth-child(3) {background: var(--dim)}
+.palette div:nth-child(n+4) {background: var(--paper); color: var(--ink); border: 1px solid var(--line)}
+.palette div:last-child {background: white}
+.type {display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: center}
+.type .text-link {margin: 24px 24px 0 0}
+.sample {font-size: clamp(50px,6vw,105px); line-height: 1; letter-spacing: -.06em; font-weight: 620}
+.preview {width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line)}
+@media (max-width: 759px) {
+  .kit .intro {margin: 60px 0 36px}
+  .downloads, .type {grid-template-columns: 1fr; gap: 32px}
+  .downloads span {aspect-ratio: 2}
+  .palette {grid-template-columns: 1fr 1fr}
+  .palette div {padding: 16px; font-size: 17px}
+  .palette div:last-child {aspect-ratio: auto; grid-column: 1/-1; flex-direction: row}
+}
