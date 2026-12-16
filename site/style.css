@@ -35,7 +35,7 @@ header {position: sticky; top: 0; z-index: 10; background: rgb(255 255 255 / .94
 .header-row, nav, .header-actions, .brand, .actions, .btn, nav a, .beta, .float, .strip a {display: flex; align-items: center}
 .header-row {height: calc(var(--nav) - 1px); justify-content: space-between}
 .brand {gap: 9px; line-height: 1; font-size: 28px; font-weight: 760; letter-spacing: -.058em; white-space: nowrap}
-.brand img {width: 168px; height: auto}
+.brand img {width: 194px; height: auto}
 nav {gap: clamp(24px, 2.7vw, 48px); margin-left: -1vw}
 nav a {font-size: 15px; font-weight: 550; letter-spacing: -.025em; gap: 3px; transition: color .2s}
 nav a .icon, .github .icon:last-child {width: 16px; height: 16px}
@@ -274,7 +274,7 @@ footer a:hover {color: var(--blue)}
 @media (max-width: 1099px) {
   :root {--gutter: 5vw; --nav: 76px}
   .brand {font-size: 25px}
-  .brand img {width: 151px}
+  .brand img {width: 172px}
   .hero-content {min-height: 530px}
   .pitch p {font-size: 17px; width: 95%}
   .art {width: 108%; margin: 0}
@@ -333,7 +333,7 @@ footer a:hover {color: var(--blue)}
   :root {--gutter: max(20px, 5.6vw); --space: 64px; --nav: 66px}
   .wrap {max-width: 570px}
   .brand {font-size: 23px; gap: 6px}
-  .brand img {width: 137px}
+  .brand img {width: min(40vw,158px)}
   .github {font-size: 13px; min-height: 37px; gap: 6px; padding: 0 14px}
   .github .icon:last-child {display: none}
   .github .icon:first-child {width: 18px; height: 18px}

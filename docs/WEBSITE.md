@@ -1,4 +1,4 @@
-# Better UPI project website
+# Better YouPI project website
 
 [Website](https://raghav6upta.github.io/Better-YouPI-PG/) · [Brand assets](https://raghav6upta.github.io/Better-YouPI-PG/brand.html)
 
