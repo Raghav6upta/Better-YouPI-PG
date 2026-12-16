@@ -1,5 +1,7 @@
 # Better-YouPI-PG
 
+[Project website](https://raghav6upta.github.io/Better-YouPI-PG/) · [How it works](https://raghav6upta.github.io/Better-YouPI-PG/#how-it-works) · [Brand assets](https://raghav6upta.github.io/Better-YouPI-PG/brand.html)
+
 **Verify UPI receipts through Amazon Pay without waiting for bank SMS/email alerts or polling Gmail. Configure Amazon Pay and WhatsApp checkout OTPs from the admin dashboard.**
 
 An experimental fork maintained by [Raghav6upta](https://github.com/Raghav6upta), based on [YouPI PG](https://github.com/youpi-pg/YouPI-PG), originally credited to [Gaurav](https://github.com/gxurav1710) and Zenuxs. The original checkout and payment lifecycle provide the foundation; this fork adds an Amazon Pay observer and simpler account setup.
