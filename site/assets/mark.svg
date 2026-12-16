@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 44" fill="none">
+  <title>Better YouPI</title>
+  <defs>
+    <linearGradient id="top" x1="10" y1="1" x2="33" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#218aff"/><stop offset=".62" stop-color="#085bff"/><stop offset="1" stop-color="#0035ce"/>
+    </linearGradient>
+    <linearGradient id="base" x1="2" y1="39" x2="31" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0040ed"/><stop offset="1" stop-color="#0876ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#top)" d="M13 1H36.6C45.6 1 49.5 10.2 43.3 17.4L35.3 26.5H11L19 17.5H30.2L36 10.5H4.8L13 1Z"/>
+  <path fill="#064bf0" d="M15.5 10.5H25.8L14.83 33.5H4.53Z"/>
+  <path fill="url(#base)" d="M18.9 17.5H33.1C44.5 17.5 48.6 28 41.8 35.7L39 38.9C36.7 41.5 33.4 43 29.8 43H0L4.53 33.5H28.9L35 26.5H11L18.9 17.5Z"/>
+</svg>
